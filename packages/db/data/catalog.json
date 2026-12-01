@@ -1,0 +1,1601 @@
+{
+  "generatedAt": "2026-12-01T20:39:12.892Z",
+  "markets": [
+    {
+      "slug": "sports",
+      "name": "Sports & Lifestyle",
+      "intro": "Movimento, ritmo e corpo em foco. Nossa base mais forte.",
+      "order": 1
+    },
+    {
+      "slug": "events",
+      "name": "Events & Culture",
+      "intro": "O instante certo, entregue com a atenção de um filme.",
+      "order": 2
+    },
+    {
+      "slug": "hospitality",
+      "name": "Hospitality & Spaces",
+      "intro": "Espaços que se sentem antes de serem vistos.",
+      "order": 3
+    },
+    {
+      "slug": "fashion",
+      "name": "Fashion & Beauty",
+      "intro": "Detalhe, textura e luz. Imagem que sustenta o produto sem ruído.",
+      "order": 4
+    }
+  ],
+  "projects": [
+    {
+      "slug": "nike",
+      "market": "sports",
+      "name": "Nike",
+      "kind": "photo",
+      "coverKey": "logo-nike",
+      "coverPad": "16%",
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 0,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-nike.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 472,
+          "aspect": "225:118",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-1.webp",
+          "thumbKey": "nike-1-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-2.webp",
+          "thumbKey": "nike-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-3.webp",
+          "thumbKey": "nike-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-4.webp",
+          "thumbKey": "nike-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-5.webp",
+          "thumbKey": "nike-5-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-6.webp",
+          "thumbKey": "nike-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-7.webp",
+          "thumbKey": "nike-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-8.webp",
+          "thumbKey": "nike-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-9.webp",
+          "thumbKey": "nike-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "nike-10.webp",
+          "thumbKey": "nike-10-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "slug": "cimed",
+      "market": "sports",
+      "name": "Cimed",
+      "kind": "photo",
+      "coverKey": "logo-cimed",
+      "coverPad": "14%",
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 1,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-cimed.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 210,
+          "aspect": "30:7",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-1.webp",
+          "thumbKey": "cimed-1-t.webp",
+          "width": 1717,
+          "height": 1800,
+          "aspect": "1717:1800",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-2.webp",
+          "thumbKey": "cimed-2-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-3.webp",
+          "thumbKey": "cimed-3-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-4.webp",
+          "thumbKey": "cimed-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-5.webp",
+          "thumbKey": "cimed-5-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-6.webp",
+          "thumbKey": "cimed-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-7.webp",
+          "thumbKey": "cimed-7-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-8.webp",
+          "thumbKey": "cimed-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-9.webp",
+          "thumbKey": "cimed-9-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "cimed-10.webp",
+          "thumbKey": "cimed-10-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "slug": "corehaus",
+      "market": "sports",
+      "name": "Core Haus",
+      "kind": "mix",
+      "coverKey": "logo-corehaus",
+      "coverPad": "12%",
+      "vimeoId": "1249813960",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 2,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-corehaus.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 118,
+          "aspect": "450:59",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "corehaus.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "corehaus.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-1.webp",
+          "thumbKey": "corehaus-1-t.webp",
+          "width": 1201,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-2.webp",
+          "thumbKey": "corehaus-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-3.webp",
+          "thumbKey": "corehaus-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-4.webp",
+          "thumbKey": "corehaus-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-5.webp",
+          "thumbKey": "corehaus-5-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-6.webp",
+          "thumbKey": "corehaus-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-7.webp",
+          "thumbKey": "corehaus-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-8.webp",
+          "thumbKey": "corehaus-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-9.webp",
+          "thumbKey": "corehaus-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "corehaus-10.webp",
+          "thumbKey": "corehaus-10-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813960",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 65,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "goldko",
+      "market": "events",
+      "name": "GoldKo",
+      "kind": "mix",
+      "coverKey": "logo-goldko",
+      "coverPad": "16%",
+      "vimeoId": "1249814386",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 3,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-goldko.webp",
+          "thumbKey": null,
+          "width": 1103,
+          "height": 318,
+          "aspect": "1103:318",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "goldko.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "goldko.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-1.webp",
+          "thumbKey": "goldko-1-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-2.webp",
+          "thumbKey": "goldko-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-3.webp",
+          "thumbKey": "goldko-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-4.webp",
+          "thumbKey": "goldko-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-5.webp",
+          "thumbKey": "goldko-5-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-6.webp",
+          "thumbKey": "goldko-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-7.webp",
+          "thumbKey": "goldko-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-8.webp",
+          "thumbKey": "goldko-8-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-9.webp",
+          "thumbKey": "goldko-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "goldko-10.webp",
+          "thumbKey": "goldko-10-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249814386",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 58,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "oxxo",
+      "market": "events",
+      "name": "Oxxo",
+      "kind": "mix",
+      "coverKey": "logo-oxxo",
+      "coverPad": "10%",
+      "vimeoId": "1249813936",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 4,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-oxxo.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 415,
+          "aspect": "180:83",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "oxxo.mp4",
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "oxxo.jpg",
+          "thumbKey": null,
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813936",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 23,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "mandy",
+      "market": "events",
+      "name": "Mandy Bolos",
+      "kind": "film",
+      "coverKey": "logo-mandy",
+      "coverPad": "14%",
+      "vimeoId": "1249813937",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 5,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-mandy.webp",
+          "thumbKey": null,
+          "width": 920,
+          "height": 581,
+          "aspect": "920:581",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "mandy.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "mandy.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813937",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 55,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "otelo",
+      "market": "events",
+      "name": "Prêmio Grande Otelo",
+      "kind": "live",
+      "coverKey": "logo-otelo",
+      "coverPad": null,
+      "vimeoId": "1250019103",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 6,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-otelo.webp",
+          "thumbKey": null,
+          "width": 657,
+          "height": 399,
+          "aspect": "219:133",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "otelo.mp4",
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "otelo.jpg",
+          "thumbKey": null,
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1250019103",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 55,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "eucatex",
+      "market": "events",
+      "name": "Eucatex (Expo Revestir)",
+      "kind": "live",
+      "coverKey": "logo-exporevestir",
+      "coverPad": null,
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 7,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-exporevestir.webp",
+          "thumbKey": null,
+          "width": 626,
+          "height": 228,
+          "aspect": "313:114",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "eucatex.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "eucatex.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "cortag",
+      "market": "events",
+      "name": "Cortag",
+      "kind": "live",
+      "coverKey": "logo-cortag",
+      "coverPad": null,
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 8,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-cortag.webp",
+          "thumbKey": null,
+          "width": 939,
+          "height": 290,
+          "aspect": "939:290",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "cortag.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "cortag.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "six",
+      "market": "hospitality",
+      "name": "Six Luxury Summit",
+      "kind": "photo",
+      "coverKey": "logo-six",
+      "coverPad": "14%",
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 9,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-six.webp",
+          "thumbKey": null,
+          "width": 993,
+          "height": 1002,
+          "aspect": "1:1",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-1.webp",
+          "thumbKey": "six-1-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-2.webp",
+          "thumbKey": "six-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-3.webp",
+          "thumbKey": "six-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-4.webp",
+          "thumbKey": "six-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-5.webp",
+          "thumbKey": "six-5-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-6.webp",
+          "thumbKey": "six-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-7.webp",
+          "thumbKey": "six-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-8.webp",
+          "thumbKey": "six-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-9.webp",
+          "thumbKey": "six-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "six-10.webp",
+          "thumbKey": "six-10-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "slug": "casacor",
+      "market": "hospitality",
+      "name": "CasaCor 2026",
+      "kind": "live",
+      "coverKey": "logo-casacor",
+      "coverPad": null,
+      "vimeoId": "1250019104",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 10,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-casacor.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 342,
+          "aspect": "50:19",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "casacor.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "casacor.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1250019104",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 44,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "casamento",
+      "market": "hospitality",
+      "name": "Casamento em restaurante",
+      "kind": "film",
+      "coverKey": "casamento-cover",
+      "coverPad": "0",
+      "vimeoId": "1249813939",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 11,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "casamento-cover.webp",
+          "thumbKey": null,
+          "width": 1166,
+          "height": 1750,
+          "aspect": "2:3",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "casamento.mp4",
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "casamento.jpg",
+          "thumbKey": null,
+          "width": 1280,
+          "height": 720,
+          "aspect": "16:9",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813939",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 94,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "quintoandar",
+      "market": "hospitality",
+      "name": "QuintoAndar",
+      "kind": "live",
+      "coverKey": "logo-quintoandar",
+      "coverPad": null,
+      "vimeoId": null,
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 12,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-quintoandar.webp",
+          "thumbKey": null,
+          "width": 787,
+          "height": 104,
+          "aspect": "787:104",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "quintoandar.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "quintoandar.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "montt",
+      "market": "fashion",
+      "name": "MonttCo",
+      "kind": "film",
+      "coverKey": "logo-montt",
+      "coverPad": "10%",
+      "vimeoId": "1249813940",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 13,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-montt.webp",
+          "thumbKey": null,
+          "width": 900,
+          "height": 119,
+          "aspect": "900:119",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "montt.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "montt.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813940",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 52,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "bliss",
+      "market": "fashion",
+      "name": "Bliss",
+      "kind": "mix",
+      "coverKey": "logo-bliss",
+      "coverPad": "12%",
+      "vimeoId": "1249814311",
+      "featured": false,
+      "chapter": false,
+      "status": null,
+      "summary": null,
+      "links": [],
+      "order": 14,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-bliss.webp",
+          "thumbKey": null,
+          "width": 1400,
+          "height": 485,
+          "aspect": "280:97",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "bliss.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "bliss.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-1.webp",
+          "thumbKey": "bliss-1-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-2.webp",
+          "thumbKey": "bliss-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-3.webp",
+          "thumbKey": "bliss-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-4.webp",
+          "thumbKey": "bliss-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-5.webp",
+          "thumbKey": "bliss-5-t.webp",
+          "width": 1800,
+          "height": 1200,
+          "aspect": "3:2",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-6.webp",
+          "thumbKey": "bliss-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-7.webp",
+          "thumbKey": "bliss-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-8.webp",
+          "thumbKey": "bliss-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-9.webp",
+          "thumbKey": "bliss-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "bliss-10.webp",
+          "thumbKey": "bliss-10-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249814311",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 72,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "explore",
+      "market": null,
+      "name": "Explore Mode",
+      "kind": "mix",
+      "coverKey": null,
+      "coverPad": null,
+      "vimeoId": "1251726113",
+      "featured": true,
+      "chapter": false,
+      "status": null,
+      "summary": "Lançamento de uma coleção no JK Iguatemi. Nossa entrega mais recente: filme, fotografia e conteúdo em Real time, sob uma única visão criativa.",
+      "links": [
+        {
+          "label": "Real time 1",
+          "url": "https://drive.google.com/file/d/1DtjP8m3wSzfnCk4HDD_dQcyzfQ5IEGtS/view"
+        },
+        {
+          "label": "Real time 2",
+          "url": "https://drive.google.com/file/d/1WstuF5gPHfd3S_mzdkV39ODv01y1HTRK/view"
+        }
+      ],
+      "order": 15,
+      "media": [
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "explore.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "explore.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-1.webp",
+          "thumbKey": "explore-1-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 1
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-2.webp",
+          "thumbKey": "explore-2-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 2
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-3.webp",
+          "thumbKey": "explore-3-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 3
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-4.webp",
+          "thumbKey": "explore-4-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 4
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-5.webp",
+          "thumbKey": "explore-5-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 5
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-6.webp",
+          "thumbKey": "explore-6-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 6
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-7.webp",
+          "thumbKey": "explore-7-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 7
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-8.webp",
+          "thumbKey": "explore-8-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 8
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-9.webp",
+          "thumbKey": "explore-9-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 9
+        },
+        {
+          "type": "image",
+          "role": "photo",
+          "storageKey": "explore-10.webp",
+          "thumbKey": "explore-10-t.webp",
+          "width": 1200,
+          "height": 1800,
+          "aspect": "2:3",
+          "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1251726113",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 61,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "slug": "f1",
+      "market": null,
+      "name": "Formula 1",
+      "kind": "live",
+      "coverKey": "logo-f1",
+      "coverPad": "5%",
+      "vimeoId": null,
+      "featured": false,
+      "chapter": true,
+      "status": "em_preparacao",
+      "summary": "Três dias de cobertura, com cinema, fotografia e Live trabalhando juntos e entregando tudo em Real time.",
+      "links": [],
+      "order": 16,
+      "media": [
+        {
+          "type": "image",
+          "role": "cover",
+          "storageKey": "logo-f1.webp",
+          "thumbKey": null,
+          "width": 650,
+          "height": 1000,
+          "aspect": "13:20",
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "f1.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "f1.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "order": 0
+        }
+      ]
+    }
+  ],
+  "photoCategories": [
+    {
+      "slug": "esporte",
+      "name": "Esporte",
+      "description": "Atletas, treinos e competições.",
+      "order": 1
+    },
+    {
+      "slug": "eventos",
+      "name": "Eventos",
+      "description": "Eventos corporativos, culturais e casamentos.",
+      "order": 2
+    },
+    {
+      "slug": "marcas",
+      "name": "Marcas",
+      "description": "Produto, campanha e conteúdo para marcas.",
+      "order": 3
+    },
+    {
+      "slug": "estudio-retrato",
+      "name": "Estúdio e retrato",
+      "description": "Retratos com luz construída.",
+      "order": 4
+    },
+    {
+      "slug": "festas",
+      "name": "Festas",
+      "description": "Aniversários adultos e despedidas de solteira.",
+      "order": 5
+    }
+  ]
+}

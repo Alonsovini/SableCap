@@ -1,0 +1,17 @@
+{
+  "name": "sablecab",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev": "pnpm --filter @sablecab/web dev",
+    "build": "pnpm --filter @sablecab/web build",
+    "start": "pnpm --filter @sablecab/web start",
+    "lint": "pnpm --filter @sablecab/web lint",
+    "typecheck": "pnpm -r typecheck",
+    "catalog": "pnpm --filter @sablecab/db catalog",
+    "db:generate": "pnpm --filter @sablecab/db generate",
+    "db:migrate": "pnpm --filter @sablecab/db migrate",
+    "db:seed": "pnpm --filter @sablecab/db seed",
+    "media:upload": "pnpm --filter @sablecab/db upload"
+  }
+}

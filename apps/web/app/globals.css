@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* Paleta SABLE CAB: base escura (preto e espresso), respiro em off-white, areia e glow como acento.
+   Referências observadas: seções sticky e ruído (palominoprod), pílulas em caixa alta e off-white (turismo.gov.st). */
+@theme {
+  --color-ink: #000000;
+  --color-espresso: #110b08;
+  --color-umber: #1a110c;
+  --color-cocoa: #2a1a11;
+  --color-glow: #b07a4c;
+  --color-sand: #e8d5c4;
+  --color-mute: #a39080;
+  --color-paper: #eeedea;
+  --color-line: rgb(232 213 196 / 0.16);
+  --color-line-dark: rgb(17 11 8 / 0.14);
+  --font-display: var(--font-italiana), "Didot", Georgia, serif;
+  --font-sans: var(--font-host), "Helvetica Neue", Arial, sans-serif;
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root {
+  color-scheme: dark;
+  --header-h: 64px;
+}
+
+html {
+  background: var(--color-espresso);
+  -webkit-text-size-adjust: 100%;
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  background: var(--color-espresso);
+  color: var(--color-sand);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--color-glow); color: var(--color-espresso); }
+:focus-visible { outline: 1px solid var(--color-glow); outline-offset: 4px; }
+
+/* Ruído fino sobre toda a página, como película */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain 1.2s steps(6) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -3%); }
+  60% { transform: translate(-2%, -1%); }
+  80% { transform: translate(3%, 3%); }
+  100% { transform: translate(0, 0); }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: max(20px, env(safe-area-inset-left, 0px));
+  }
+  @media (min-width: 768px) { .wrap { padding-inline: 40px; } }
+
+  .label {
+    font-size: 0.6875rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--color-mute);
+  }
+
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  /* Botão em pílula, caixa alta, 12px, peso 700, tracking 1.2px */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 0 22px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    border: 1px solid currentColor;
+    transition: background-color 0.35s var(--ease-out-soft), color 0.35s var(--ease-out-soft), border-color 0.35s;
+    white-space: nowrap;
+  }
+  .pill-solid { background: var(--color-sand); color: var(--color-espresso); border-color: var(--color-sand); }
+  .pill-solid:hover { background: transparent; color: var(--color-sand); }
+  .pill-ghost { color: var(--color-sand); border-color: var(--color-line); }
+  .pill-ghost:hover { border-color: var(--color-glow); background: rgb(176 122 76 / 0.12); }
+  .pill-dark { background: var(--color-espresso); color: var(--color-paper); border-color: var(--color-espresso); }
+  .pill-dark:hover { background: transparent; color: var(--color-espresso); }
+
+  .hairline { border-color: var(--color-line); }
+}
+
+/* Faixa de marcas: desliza em loop e pausa com o mouse ou o foco */
+.marquee-track { animation: marquee 40s linear infinite; }
+.group:hover .marquee-track, .group:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
+
+/* Reduzir movimento (configuração do sistema): as animações do site continuam, mais calmas.
+   Só saem o scroll com inércia (Lenis), o tremor do grão e a poeira 3D. */
+@media (prefers-reduced-motion: reduce) {
+  .grain::after { animation: none; }
+}
