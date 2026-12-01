@@ -9,6 +9,9 @@ export interface CatalogMedia {
   height: number | null;
   aspect: string | null;
   duration?: number | null;
+  title?: string | null;
+  credit?: string | null;
+  sizeBytes?: number | null;
   order: number;
 }
 

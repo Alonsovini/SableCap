@@ -59,3 +59,20 @@ export function VimeoFrame({ id, aspect, title }: { id: string; aspect: string |
     </div>
   );
 }
+
+/** Filme completo hospedado por nós: player nativo, no formato real, carrega só os metadados até tocar. */
+export function FilmPlayer({ src, poster, aspect, title }: { src: string; poster: string | null; aspect: string | null; title: string }) {
+  return (
+    <div className="relative w-full overflow-hidden border border-line bg-black" style={{ aspectRatio: cssAspect(aspect, "16 / 9") }}>
+      <video
+        controls
+        playsInline
+        preload="metadata"
+        poster={poster ? mediaUrl(poster) : undefined}
+        src={mediaUrl(src)}
+        aria-label={title}
+        className="absolute inset-0 h-full w-full object-contain"
+      />
+    </div>
+  );
+}

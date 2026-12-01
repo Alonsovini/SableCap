@@ -3,7 +3,14 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getCatalog, getProject } from "@/lib/catalog";
 import { KIND_LABEL, find, isPortrait, mediaUrl, photosOf } from "@/lib/media";
-import { PreviewVideo, VimeoFrame } from "@/components/MediaFrame";
+import { FilmPlayer, PreviewVideo, VimeoFrame } from "@/components/MediaFrame";
+
+function fmtDuration(sec?: number | null) {
+  if (!sec) return "";
+  const m = Math.floor(sec / 60);
+  const s = Math.round(sec % 60);
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
 import { Gallery } from "@/components/Gallery";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { Footer } from "@/components/Footer";
@@ -28,7 +35,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
   const market = catalog.markets.find((m) => m.slug === p.market);
   const preview = find(p, "preview");
-  const film = find(p, "film");
+  const film = p.media.find((m) => m.role === "film" && m.storageKey.startsWith("vimeo:")) ?? null;
+  const films = p.media.filter((m) => m.role === "film" && !m.storageKey.startsWith("vimeo:"));
   const photos = photosOf(p);
   const k = KIND_LABEL[p.kind];
   const back = p.market ? `/#${p.market}` : p.chapter ? "/#f1" : "/#explore";
@@ -73,8 +81,46 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      {/* Preview e filme lado a lado no desktop; empilhados no celular. Cada um no seu formato. */}
-      {(preview || film) && (
+      {/* Filmes próprios, vindos do banco: cada um no seu formato (9:16 lado a lado, 16:9 na largura toda) */}
+      {films.length > 0 && (
+        <section id="filme" className="wrap scroll-mt-20 pb-16">
+          <span className="label mb-5 block">{films.length > 1 ? `${films.length} filmes` : "Filme completo"}</span>
+          <div className="grid grid-cols-1 items-start gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {films.map((f) => (
+              <Reveal
+                key={f.storageKey}
+                className={isPortrait(f.aspect) ? "mx-auto w-full max-w-[440px] sm:max-w-none" : "sm:col-span-2 lg:col-span-3"}
+              >
+                <FilmPlayer
+                  src={f.storageKey}
+                  poster={f.thumbKey ?? find(p, "poster")?.storageKey ?? null}
+                  aspect={f.aspect}
+                  title={`${p.name}, ${f.title ?? "filme"}`}
+                />
+                <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <span className="font-display text-2xl">{f.title}</span>
+                  <span className="label tabular-nums">
+                    {f.aspect} · {fmtDuration(f.duration)}
+                    {f.credit ? ` · ${f.credit}` : ""}
+                  </span>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+          {p.links.length > 0 && (
+            <div className="mt-10 flex flex-wrap gap-2.5">
+              {p.links.map((l) => (
+                <a key={l.url} href={l.url} target="_blank" rel="noopener" className="pill pill-ghost">
+                  {l.label}
+                </a>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Sem filme próprio: preview e filme do Vimeo lado a lado no desktop. Cada um no seu formato. */}
+      {films.length === 0 && (preview || film) && (
         <section id="filme" className="wrap scroll-mt-20 pb-16">
           <div className={`grid items-start gap-6 ${preview && film ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]" : ""}`}>
             {preview && (

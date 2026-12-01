@@ -8,3 +8,6 @@ out
 .turbo
 .vercel
 apps/web/public/media
+
+packages/db/.pgdata
+*.part.mp4

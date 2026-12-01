@@ -15,7 +15,10 @@
     "migrate": "drizzle-kit migrate",
     "seed": "tsx scripts/seed.ts",
     "upload": "tsx scripts/upload.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "films:import": "tsx scripts/import-films.ts",
+    "local": "tsx scripts/local-db.ts",
+    "export": "tsx scripts/export.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.44.0",
@@ -26,6 +29,7 @@
     "@types/node": "^22.10.0",
     "dotenv": "^16.4.7",
     "drizzle-kit": "^0.31.0",
+    "embedded-postgres": "19.0.0-beta.20",
     "image-size": "^2.0.0",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"

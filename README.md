@@ -29,6 +29,26 @@ esse `aspect` como `aspect-ratio`; nenhum formato é forçado.
 Formatos medidos: previews e filmes de Oxxo, Prêmio Grande Otelo e Casamento em **16:9**; todos os outros em **9:16**.
 Fotos em 2:3 e 3:2.
 
+## Filmes completos
+
+Os filmes ficam em `media/films/` (H.264, lado menor 1080 px, até 30 fps), e cada projeto pode ter mais de um.
+Para converter de novo a partir dos originais:
+
+```bash
+pnpm films:import "C:\caminho\Trabalhos Alonso"   # converte só o que falta
+pnpm catalog && pnpm db:seed && pnpm db:export
+```
+
+A lista que liga cada arquivo ao projeto, com título e crédito, está em `packages/db/scripts/films.ts`.
+
+## Banco local
+
+`pnpm db:local` sobe um Postgres local (servidor oficial, via embedded-postgres) em `localhost:5433`.
+Use `DATABASE_URL=postgres://postgres:sablecab@localhost:5433/sablecab` no `.env`.
+
+O site lê do banco quando há `DATABASE_URL`. Sem ele, como na Vercel hoje, lê `packages/db/data/catalog.json`,
+que é o export do banco gerado por `pnpm db:export`. Por isso, depois de mudar o banco, rode o export e faça o commit.
+
 ## Banco (Postgres gerenciado: Neon ou Supabase)
 
 1. Copie `.env.example` para `.env` e preencha `DATABASE_URL`.
@@ -46,6 +66,7 @@ O banco guarda só dados. Os arquivos ficam no armazenamento de objetos, e os fi
 ## Deploy (Vercel)
 
 - Root directory: `apps/web`. A Vercel detecta o pnpm workspace.
+- Sem bucket: o build copia `media/` (incluindo os filmes, ~640 MB) para `public/media`. O limite da Vercel é 1 GB de arquivos estáticos por build. Ao passar disso, use um bucket ou o Vercel Blob e defina `NEXT_PUBLIC_MEDIA_BASE_URL`.
 - Variáveis: `DATABASE_URL`, `NEXT_PUBLIC_MEDIA_BASE_URL` e, quando existirem, `NEXT_PUBLIC_CONTACT_WHATSAPP` e `NEXT_PUBLIC_CONTACT_EMAIL`.
 
 ## Design e motion

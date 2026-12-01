@@ -12,6 +12,9 @@
     "db:generate": "pnpm --filter @sablecab/db generate",
     "db:migrate": "pnpm --filter @sablecab/db migrate",
     "db:seed": "pnpm --filter @sablecab/db seed",
-    "media:upload": "pnpm --filter @sablecab/db upload"
+    "media:upload": "pnpm --filter @sablecab/db upload",
+    "films:import": "pnpm --filter @sablecab/db films:import",
+    "db:local": "pnpm --filter @sablecab/db local",
+    "db:export": "pnpm --filter @sablecab/db export"
   }
 }

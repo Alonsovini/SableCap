@@ -10,6 +10,8 @@ import { imageSize } from "image-size";
 import { aspectOf } from "../src/aspect";
 import type { Catalog, CatalogMedia, CatalogProject } from "../src/catalog-types";
 import { MARKETS, PHOTO_CATEGORIES, PROJECTS } from "./projects";
+import { filmKeys } from "./films";
+import { statSync } from "node:fs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const MEDIA_DIR = resolve(here, "../../../media");
@@ -85,6 +87,20 @@ async function main() {
         media.push(ph);
       }
     }
+    // Filmes próprios (convertidos para a web em media/films/)
+    filmKeys()
+      .filter((f) => f.project === p.slug)
+      .forEach((f, n) => {
+        const file = join(MEDIA_DIR, f.key);
+        if (!existsSync(file)) return;
+        const v = probeVideo(file);
+        media.push({
+          type: "video", role: "film", storageKey: f.key, thumbKey: existsSync(join(MEDIA_DIR, f.poster)) ? f.poster : null,
+          width: v.width, height: v.height, aspect: aspectOf(v.width, v.height), duration: v.duration,
+          title: f.title, credit: f.credit, sizeBytes: statSync(file).size, order: n + 1,
+        });
+        console.log(`filme ${f.key}: ${v.width}x${v.height} (${aspectOf(v.width, v.height)}), ${Math.round(v.duration ?? 0)} s`);
+      });
     if (p.vimeo) {
       const v = await vimeoSize(p.vimeo);
       media.push({

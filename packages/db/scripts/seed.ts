@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { eq } from "drizzle-orm";
+import { migrate } from "drizzle-orm/postgres-js/migrator";
 import { getDb } from "../src/client";
 import { markets, media, photoCategories, projects } from "../src/schema";
 import type { Catalog } from "../src/catalog-types";
@@ -14,6 +15,7 @@ config({ path: resolve(here, "../../../.env") });
 async function main() {
   const db = getDb();
   if (!db) throw new Error("Defina DATABASE_URL no .env da raiz.");
+  await migrate(db, { migrationsFolder: resolve(here, "../drizzle") });
   const catalog = JSON.parse(readFileSync(resolve(here, "../data/catalog.json"), "utf8")) as Catalog;
 
   const marketId = new Map<string, number>();

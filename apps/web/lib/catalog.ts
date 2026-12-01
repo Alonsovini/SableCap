@@ -11,7 +11,7 @@ export async function getCatalog(): Promise<Catalog> {
   const [ms, ps, md, cats] = await Promise.all([
     db.select().from(markets).orderBy(asc(markets.order)),
     db.select().from(projects).orderBy(asc(projects.order)),
-    db.select().from(media).orderBy(asc(media.order)),
+    db.select().from(media).orderBy(asc(media.projectId), asc(media.order)),
     db.select().from(photoCategories).orderBy(asc(photoCategories.order)),
   ]);
   const marketSlug = new Map(ms.map((m) => [m.id, m.slug]));
@@ -21,6 +21,7 @@ export async function getCatalog(): Promise<Catalog> {
     list.push({
       type: m.type, role: m.role, storageKey: m.storageKey, thumbKey: m.thumbKey,
       width: m.width, height: m.height, aspect: m.aspect, duration: m.duration, order: m.order,
+      title: m.title, credit: m.credit, sizeBytes: m.sizeBytes,
     });
     byProject.set(m.projectId, list);
   }

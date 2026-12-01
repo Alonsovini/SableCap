@@ -21,7 +21,9 @@ async function main() {
     endpoint: S3_ENDPOINT, region: S3_REGION || "auto", forcePathStyle: true,
     credentials: { accessKeyId: S3_ACCESS_KEY_ID, secretAccessKey: S3_SECRET_ACCESS_KEY },
   });
-  const files = readdirSync(MEDIA_DIR).filter((f) => TYPES[extname(f)]);
+  const files = (readdirSync(MEDIA_DIR, { recursive: true }) as string[])
+    .map((f) => f.split("\\").join("/"))
+    .filter((f) => TYPES[extname(f)] && !f.endsWith(".part.mp4"));
   let sent = 0;
   for (const f of files) {
     try {
