@@ -1,6 +1,10 @@
 import type { CatalogMedia, CatalogProject, Kind } from "@sablecab/db/catalog";
 
-const BASE = (process.env.NEXT_PUBLIC_MEDIA_BASE_URL || "/media").replace(/\/$/, "");
+/** Prefixo do site quando ele roda numa subpasta (GitHub Pages: /SableCap). Vazio na Vercel. */
+export const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+export const asset = (path: string) => `${BASE_PATH}${path}`;
+
+const BASE = (process.env.NEXT_PUBLIC_MEDIA_BASE_URL || `${BASE_PATH}/media`).replace(/\/$/, "");
 
 export const mediaUrl = (key: string) => `${BASE}/${key}`;
 

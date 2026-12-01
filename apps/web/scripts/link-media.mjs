@@ -11,7 +11,7 @@ const target = resolve(here, "../../../media");
 const dest = resolve(here, "../public/media");
 const copy = process.argv.includes("--copy") || !!process.env.VERCEL || !!process.env.CI;
 
-if (process.env.NEXT_PUBLIC_MEDIA_BASE_URL) {
+if (/^https?:/.test(process.env.NEXT_PUBLIC_MEDIA_BASE_URL || "")) {
   console.log("Mídia vem de NEXT_PUBLIC_MEDIA_BASE_URL; public/media não é necessário.");
 } else if (copy) {
   if (existsSync(dest) && lstatSync(dest).isSymbolicLink()) rmSync(dest);

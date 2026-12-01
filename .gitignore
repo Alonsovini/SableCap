@@ -11,3 +11,4 @@ apps/web/public/media
 
 packages/db/.pgdata
 *.part.mp4
+apps/web/out

@@ -4,13 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "node scripts/link-media.mjs",
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/link-media.mjs && next dev",
+    "build": "node scripts/link-media.mjs && next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit",
-    "prebuild": "node scripts/link-media.mjs"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

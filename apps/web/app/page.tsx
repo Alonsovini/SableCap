@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getCatalog } from "@/lib/catalog";
-import { find, isPortrait } from "@/lib/media";
+import { asset, find, isPortrait } from "@/lib/media";
 import { Hero, type HeroSlide } from "@/components/Hero";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { PreviewVideo } from "@/components/MediaFrame";
@@ -15,15 +15,15 @@ import { Footer } from "@/components/Footer";
 export const revalidate = 3600;
 
 const BRANDS = [
-  { src: "/assets/logo-oxxo.png", alt: "Oxxo" },
-  { src: "/assets/logo-f1.png", alt: "Formula 1" },
-  { src: "/assets/logo-goldko.png", alt: "GoldKo" },
+  { src: asset("/assets/logo-oxxo.png"), alt: "Oxxo" },
+  { src: asset("/assets/logo-f1.png"), alt: "Formula 1" },
+  { src: asset("/assets/logo-goldko.png"), alt: "GoldKo" },
   { alt: "Core Haus" },
-  { src: "/assets/logo-quintoandar.png", alt: "QuintoAndar" },
-  { src: "/assets/logo-eucatex.png", alt: "Eucatex" },
-  { src: "/assets/logo-cortag.png", alt: "Cortag" },
-  { src: "/assets/logo-exporevestir.png", alt: "Expo Revestir" },
-  { src: "/assets/logo-abc.png", alt: "Academia Brasileira de Cinema" },
+  { src: asset("/assets/logo-quintoandar.png"), alt: "QuintoAndar" },
+  { src: asset("/assets/logo-eucatex.png"), alt: "Eucatex" },
+  { src: asset("/assets/logo-cortag.png"), alt: "Cortag" },
+  { src: asset("/assets/logo-exporevestir.png"), alt: "Expo Revestir" },
+  { src: asset("/assets/logo-abc.png"), alt: "Academia Brasileira de Cinema" },
 ];
 
 const LENSES = [
