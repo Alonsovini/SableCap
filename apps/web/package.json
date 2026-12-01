@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/link-media.mjs && next dev",
-    "build": "node scripts/link-media.mjs && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
