@@ -1,0 +1,115 @@
+Auditoria SVG - logo-design-skill (scripts/svg_audit.py) - 2026-12-01 17:53
+Arquivos escuros auditados com --bg #110b08; versoes claras com --bg #EEEDEA; favicon nos dois.
+
+################ direcao-1
+
+=== monograma.svg  (4482 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #e8d5c4 · gradients 0 · anchors 140
+margins L22.3 R22.4 T31.5 B31.5 · bbox fill 0.622
+· INFO [complexity] 140 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal.svg  (6151 bytes)
+viewBox 0 0 1096 256 · aspect 4.281 (horizontal)
+colours 1: #e8d5c4 · gradients 0 · anchors 242
+margins L30.7 R30.4 T30.0 B30.0 · bbox fill 0.723
+· INFO [complexity] 242 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== favicon.svg  (3827 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 115
+margins L8.2 R8.2 T10.5 B10.5 · bbox fill 0.859
+· INFO [complexity] 115 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal-claro.svg  (6165 bytes)
+viewBox 0 0 1096 256 · aspect 4.281 (horizontal)
+colours 1: #110b08 · gradients 0 · anchors 242
+margins L30.7 R30.4 T30.0 B30.0 · bbox fill 0.723
+· INFO [complexity] 242 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== favicon.svg  (3827 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 115
+margins L8.2 R8.2 T10.5 B10.5 · bbox fill 0.859
+· INFO [complexity] 115 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+################ direcao-2
+
+=== monograma.svg  (7106 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #e8d5c4 · gradients 0 · anchors 214
+margins L39.6 R39.6 T22.1 B22.0 · bbox fill 0.572
+· INFO [complexity] 214 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal.svg  (5851 bytes)
+viewBox 0 0 1389 256 · aspect 5.426 (extra-wide)
+colours 1: #e8d5c4 · gradients 0 · anchors 239
+margins L30.3 R30.0 T30.0 B30.0 · bbox fill 0.732
+· INFO [complexity] 239 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+· INFO [extra-wide] Extra-wide lockup (>4.5:1) shrinks badly; provide a stacked lockup and a standalone symbol.
+production-readiness score: 98/100 (heuristic)
+
+=== favicon.svg  (7035 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 214
+margins L23.9 R23.8 T6.0 B6.1 · bbox fill 0.775
+· INFO [complexity] 214 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal-claro.svg  (5865 bytes)
+viewBox 0 0 1389 256 · aspect 5.426 (extra-wide)
+colours 1: #110b08 · gradients 0 · anchors 239
+margins L30.3 R30.0 T30.0 B30.0 · bbox fill 0.732
+· INFO [complexity] 239 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+· INFO [extra-wide] Extra-wide lockup (>4.5:1) shrinks badly; provide a stacked lockup and a standalone symbol.
+production-readiness score: 98/100 (heuristic)
+
+=== favicon.svg  (7035 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 214
+margins L23.9 R23.8 T6.0 B6.1 · bbox fill 0.775
+· INFO [complexity] 214 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+################ direcao-3
+
+=== monograma.svg  (5683 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #e8d5c4 · gradients 0 · anchors 171
+margins L32.2 R32.2 T22.0 B22.0 · bbox fill 0.62
+· INFO [complexity] 171 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal.svg  (8575 bytes)
+viewBox 0 0 1081 256 · aspect 4.223 (horizontal)
+colours 1: #e8d5c4 · gradients 0 · anchors 325
+margins L30.2 R30.2 T30.0 B30.0 · bbox fill 0.723
+· INFO [complexity] 325 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== favicon.svg  (5594 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 171
+margins L10.4 R10.4 T6.0 B6.0 · bbox fill 0.875
+· INFO [complexity] 171 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== horizontal-claro.svg  (8589 bytes)
+viewBox 0 0 1081 256 · aspect 4.223 (horizontal)
+colours 1: #110b08 · gradients 0 · anchors 325
+margins L30.2 R30.2 T30.0 B30.0 · bbox fill 0.723
+· INFO [complexity] 325 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)
+
+=== favicon.svg  (5594 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #b07a4c · gradients 0 · anchors 171
+margins L10.4 R10.4 T6.0 B6.0 · bbox fill 0.875
+· INFO [complexity] 171 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 99/100 (heuristic)

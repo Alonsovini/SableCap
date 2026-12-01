@@ -33,7 +33,7 @@ export function ProjectCard({ p, index, total }: { p: CatalogProject; index: num
   useEffect(() => {
     const v = vid.current;
     if (!v || !preview) return;
-    if (on && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (on) {
       if (!v.src) v.src = mediaUrl(preview.storageKey);
       v.play().catch(() => {});
     } else v.pause();

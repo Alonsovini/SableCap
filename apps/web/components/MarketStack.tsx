@@ -20,7 +20,6 @@ export function MarketStack({ markets, projects }: { markets: CatalogMarket[]; p
 
   useGSAP(
     () => {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       const panels = gsap.utils.toArray<HTMLElement>("[data-panel]");
       panels.forEach((panel, i) => {
         const next = panels[i + 1];

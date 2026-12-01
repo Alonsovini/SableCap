@@ -1,15 +1,12 @@
 "use client";
 
-import { useReducedMotion } from "motion/react";
-
 type Item = { src?: string; alt: string };
 
 /**
  * Faixa de logos em loop contínuo. Padrão "Logo Loop" (reactbits.dev), implementação própria em CSS:
- * o conjunto é duplicado e desliza -50%. Pausa no hover e para com "reduzir movimento".
+ * o conjunto é duplicado e desliza -50%. Pausa com o mouse ou o foco.
  */
 export function Marquee({ items, speed = 40 }: { items: Item[]; speed?: number }) {
-  const reduce = useReducedMotion();
   const set = (hidden: boolean) => (
     <ul aria-hidden={hidden || undefined} className="flex shrink-0 items-center gap-14 pr-14 sm:gap-24 sm:pr-24">
       {items.map((it) => (
@@ -32,13 +29,12 @@ export function Marquee({ items, speed = 40 }: { items: Item[]; speed?: number }
       aria-label="Marcas com quem trabalhamos"
     >
       <div
-        className={`flex w-max ${reduce ? "flex-wrap" : "animate-[marquee_var(--d)_linear_infinite] group-hover:[animation-play-state:paused]"}`}
-        style={{ ["--d" as string]: `${speed}s` }}
+        className={`flex w-max marquee-track`}
+        style={{ animationDuration: `${speed}s` }}
       >
         {set(false)}
-        {!reduce && set(true)}
+        {set(true)}
       </div>
-      <style>{`@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}`}</style>
     </div>
   );
 }

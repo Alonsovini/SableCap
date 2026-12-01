@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion, type HTMLMotionProps } from "motion/react";
+import { motion, type HTMLMotionProps } from "motion/react";
 
 const EASE = [0.2, 0.7, 0.2, 1] as const;
 
@@ -8,11 +8,10 @@ const EASE = [0.2, 0.7, 0.2, 1] as const;
 export function Reveal({
   children, delay = 0, y = 28, className, ...rest
 }: HTMLMotionProps<"div"> & { delay?: number; y?: number }) {
-  const reduce = useReducedMotion();
   return (
     <motion.div
       className={className}
-      initial={reduce ? false : { opacity: 0, y }}
+      initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -12% 0px" }}
       transition={{ duration: 0.9, ease: EASE, delay }}
@@ -30,7 +29,6 @@ export function Reveal({
 export function SplitText({
   text, as: Tag = "p", className, delay = 0, stagger = 0.06,
 }: { text: string; as?: "h1" | "h2" | "h3" | "p" | "span"; className?: string; delay?: number; stagger?: number }) {
-  const reduce = useReducedMotion();
   const words = text.split(" ");
   return (
     <Tag className={className} aria-label={text}>
@@ -38,7 +36,7 @@ export function SplitText({
         <span key={i} aria-hidden className="inline-block overflow-hidden pb-[0.08em] align-bottom">
           <motion.span
             className="inline-block will-change-transform"
-            initial={reduce ? false : { y: "105%" }}
+            initial={{ y: "105%" }}
             whileInView={{ y: "0%" }}
             viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.95, ease: EASE, delay: delay + i * stagger }}

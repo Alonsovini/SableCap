@@ -15,12 +15,11 @@ export function PreviewVideo({
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const io = new IntersectionObserver(
       ([e]) => {
         if (e.isIntersecting) {
           if (!v.src) v.src = mediaUrl(src);
-          if (!reduce) v.play().catch(() => {});
+          v.play().catch(() => {});
         } else v.pause();
       },
       { rootMargin: "200px 0px" },

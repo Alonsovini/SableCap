@@ -52,8 +52,8 @@ O banco guarda só dados. Os arquivos ficam no armazenamento de objetos, e os fi
 
 - Tipografia: **Italiana** (display, conversa com o logo) e **Host Grotesk** (texto e interface).
 - Paleta: espresso `#110b08`, umber `#1a110c`, glow `#b07a4c`, areia `#e8d5c4`, mute `#a39080`, off-white `#EEEDEA`.
-- **GSAP + ScrollTrigger** com **Lenis**: capa com zoom no scroll, painéis de mercado empilhados (sticky) e frases que acendem no scroll.
+- **GSAP + ScrollTrigger** com **Lenis**: capa com carrossel de vídeos (cortina + zoom-out) que, ao rolar, fica presa e encolhe até um quadro no formato do vídeo, painéis de mercado empilhados (sticky) e frases que acendem no scroll.
 - **Motion**: entradas, texto revelado por palavra, menu em tela cheia, contadores e galeria com arrastar.
 - **three.js** (@react-three/fiber): poeira de luz na capa, carregada sob demanda e mais leve no celular.
 - Padrões inspirados em reactbits.dev (Split Text, Logo Loop), com implementação própria e sem código copiado.
-- Tudo respeita `prefers-reduced-motion`.
+- Com "reduzir movimento" ligado no sistema, as animações continuam; saem só o scroll com inércia, o tremor do grão e a poeira 3D. O carrossel tem botão de pausa e a faixa de marcas pausa com o mouse.

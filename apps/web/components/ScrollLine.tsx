@@ -12,7 +12,6 @@ export function ScrollLine({ text, className = "" }: { text: string; className?:
   const ref = useRef<HTMLParagraphElement>(null);
   useGSAP(
     () => {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       gsap.fromTo(
         "[data-w]",
         { opacity: 0.16 },

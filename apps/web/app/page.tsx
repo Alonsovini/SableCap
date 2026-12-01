@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getCatalog } from "@/lib/catalog";
 import { find, isPortrait } from "@/lib/media";
-import { Hero } from "@/components/Hero";
+import { Hero, type HeroSlide } from "@/components/Hero";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { PreviewVideo } from "@/components/MediaFrame";
 import { MarketStack } from "@/components/MarketStack";
@@ -48,10 +48,21 @@ export default async function Home() {
 
   const f1Preview = f1 && find(f1, "preview");
   const exPreview = explore && find(explore, "preview");
+  const marketName = new Map(markets.map((m) => [m.slug, m.name]));
+
+  // Capa: todos os previews (destaque e F1 primeiro), cada um com o formato medido
+  const heroSlides: HeroSlide[] = [...projects]
+    .sort((a, b) => Number(b.featured || b.chapter) - Number(a.featured || a.chapter))
+    .flatMap((p) => {
+      const pv = find(p, "preview");
+      if (!pv?.aspect) return [];
+      const market = p.market ? (marketName.get(p.market) ?? "") : p.featured ? "Destaque" : "Capítulo";
+      return [{ slug: p.slug, name: p.name, market, src: pv.storageKey, poster: find(p, "poster")?.storageKey ?? null, aspect: pv.aspect }];
+    });
 
   return (
     <>
-      <Hero />
+      <Hero portrait={heroSlides.filter((x) => isPortrait(x.aspect))} landscape={heroSlides.filter((x) => !isPortrait(x.aspect))} />
 
       {/* Capítulo Formula 1 */}
       {f1 && (
@@ -111,19 +122,6 @@ export default async function Home() {
           </div>
         </section>
       )}
-
-      {/* Assinatura */}
-      <section className="wrap py-24 sm:py-36">
-        <Reveal className="flex flex-wrap gap-x-8 gap-y-2">
-          <span className="label">Creative Direction.</span>
-          <span className="label">Visual Production.</span>
-          <span className="label">Brand Experiences.</span>
-        </Reveal>
-        <ScrollLine
-          text="One creative vision. Multiple perspectives."
-          className="display mt-8 max-w-[16ch] text-[3rem] leading-[1.02] sm:text-7xl lg:text-[7rem]"
-        />
-      </section>
 
       {/* Casa criativa: seção clara para respirar */}
       <section className="bg-paper py-20 text-espresso sm:py-32">

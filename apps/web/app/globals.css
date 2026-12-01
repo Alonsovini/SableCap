@@ -116,7 +116,13 @@ body {
   .hairline { border-color: var(--color-line); }
 }
 
+/* Faixa de marcas: desliza em loop e pausa com o mouse ou o foco */
+.marquee-track { animation: marquee 40s linear infinite; }
+.group:hover .marquee-track, .group:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
+
+/* Reduzir movimento (configuração do sistema): as animações do site continuam, mais calmas.
+   Só saem o scroll com inércia (Lenis), o tremor do grão e a poeira 3D. */
 @media (prefers-reduced-motion: reduce) {
   .grain::after { animation: none; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
