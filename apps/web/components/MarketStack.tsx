@@ -29,20 +29,20 @@ export function MarketStack({ markets, projects }: { markets: CatalogMarket[]; p
       gsap.set(panels, { autoAlpha: 0 });
       gsap.set(panels[0], { autoAlpha: 1 });
 
-      // Unidades de scroll: HOLD parado em cada mercado, MOVE na troca
-      const HOLD = 1;
-      const MOVE = 1;
+      // Unidades de scroll: HOLD parado em cada mercado, MOVE na troca. Total ~2,5 telas para os 4 mercados.
+      const HOLD = 0.4;
+      const MOVE = 0.6;
       const tl = gsap.timeline({
         defaults: { ease: "power2.inOut" },
         scrollTrigger: {
           trigger: root.current,
           start: "top top",
-          end: () => `+=${window.innerHeight * (panels.length * HOLD + (panels.length - 1) * MOVE) * 0.8}`,
+          end: () => `+=${window.innerHeight * (panels.length * HOLD + (panels.length - 1) * MOVE) * 0.75}`,
           pin: "[data-stage]",
-          scrub: 0.6,
+          scrub: 0.4,
           anticipatePin: 1,
           invalidateOnRefresh: true,
-          snap: { snapTo: "labelsDirectional", duration: { min: 0.3, max: 0.9 }, delay: 0.08, ease: "power2.inOut" },
+          snap: { snapTo: "labelsDirectional", duration: { min: 0.2, max: 0.5 }, delay: 0.05, ease: "power1.inOut" },
         },
       });
 
