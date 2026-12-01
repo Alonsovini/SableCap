@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-type Item = { src?: string; alt: string };
+type Item = { src?: string; alt: string; tall?: boolean };
 
 /**
  * Faixa de logos em loop contínuo, arrastável. Padrão "Logo Loop" (reactbits.dev), implementação própria:
@@ -113,7 +113,7 @@ export function Marquee({ items, speed = 40 }: { items: Item[]; speed?: number }
   const set = (hidden: boolean) => (
     <ul aria-hidden={hidden || undefined} className="flex shrink-0 items-center gap-14 pr-14 sm:gap-24 sm:pr-24">
       {items.map((it) => (
-        <li key={it.alt} className="flex h-8 shrink-0 items-center sm:h-11">
+        <li key={it.alt} className={`flex shrink-0 items-center ${it.tall ? "h-14 sm:h-20" : "h-8 sm:h-11"}`}>
           {it.src ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img

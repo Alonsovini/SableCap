@@ -42,7 +42,8 @@ export function Hero({ portrait, landscape }: { portrait: HeroSlide[]; landscape
     };
     pick();
     mq.addEventListener("change", pick);
-    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // Poeira 3D só no desktop: no celular os pontos ficavam por cima do vídeo
+    if (window.matchMedia("(min-width: 768px)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       const id = window.setTimeout(() => setLight(true), 1200);
       return () => {
         clearTimeout(id);
