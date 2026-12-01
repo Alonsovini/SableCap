@@ -17,6 +17,7 @@ export const revalidate = 3600;
 const BRANDS = [
   { src: asset("/assets/logo-oxxo.png"), alt: "Oxxo" },
   { src: asset("/assets/logo-f1.png"), alt: "Formula 1" },
+  { src: asset("/assets/logo-explore.webp"), alt: "Explore Mode", tall: true },
   { src: asset("/assets/logo-goldko.png"), alt: "GoldKo" },
   { src: mediaUrl("logo-corehaus.webp"), alt: "Core Haus" },
   { src: asset("/assets/logo-quintoandar.png"), alt: "QuintoAndar" },
@@ -128,6 +129,14 @@ export default async function Home() {
           </div>
         </section>
       )}
+
+      {/* Marcas: logo depois do hero e da F1, para quem chega ver com quem já trabalhamos */}
+      <section id="marcas" className="py-16 sm:py-24">
+        <div className="wrap mb-6">
+          <span className="label">Marcas</span>
+        </div>
+        <Marquee items={BRANDS} />
+      </section>
 
       {/* Casa criativa: seção clara para respirar */}
       <section className="bg-paper py-20 text-espresso sm:py-32">
@@ -246,14 +255,6 @@ export default async function Home() {
           </section>
         );
       })}
-
-      {/* Marcas */}
-      <section id="marcas" className="pt-16 sm:pt-24">
-        <div className="wrap mb-6">
-          <span className="label">Marcas</span>
-        </div>
-        <Marquee items={BRANDS} />
-      </section>
 
       {/* Time */}
       <section id="time" className="wrap py-20 sm:py-28">
