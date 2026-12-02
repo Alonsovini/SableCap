@@ -166,7 +166,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Entrada por mercado: painéis empilhados */}
+      {/* Entrada por mercado: em diagonal, alternando esquerda e direita */}
       <MarketStack markets={markets} projects={regular} />
 
       {/* Destaque Explore Mode */}
