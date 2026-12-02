@@ -13,7 +13,7 @@ const MAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
 
 const GROUPS = [
   { id: "tipo", legend: "O que você precisa", multi: true, options: ["Cobertura de evento", "Filme ou campanha", "Fotografia", "Live & Real-Time", "360 de marca"] },
-  { id: "mercado", legend: "Mercado", multi: true, options: ["Sports & Lifestyle", "Events & Culture", "Hospitality & Spaces", "Fashion & Beauty"] },
+  { id: "mercado", legend: "Mercado", multi: true, options: ["Sports & Lifestyle", "Events & Culture", "Hospitality & Spaces", "Fashion & Beauty", "Outros"] },
   { id: "prazo", legend: "Quando", multi: false, options: ["Este mês", "Nos próximos 3 meses", "Sem data definida"] },
 ] as const;
 
