@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import { WHATSAPP } from "@/lib/contact";
 
 /**
  * Contato: o cliente monta um briefing e envia por WhatsApp ou e-mail, ou copia o texto.
- * WhatsApp e e-mail ainda estão pendentes: preencha NEXT_PUBLIC_CONTACT_WHATSAPP (só números, com país e DDD)
- * e NEXT_PUBLIC_CONTACT_EMAIL. Enquanto vazios, só o botão "Copiar briefing" aparece.
+ * O WhatsApp vem de lib/contact.ts. O e-mail ainda está pendente: preencha NEXT_PUBLIC_CONTACT_EMAIL
+ * para o botão "Enviar por e-mail" aparecer.
  */
-const WA = process.env.NEXT_PUBLIC_CONTACT_WHATSAPP ?? "";
+const WA = WHATSAPP;
 const MAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
 
 const GROUPS = [

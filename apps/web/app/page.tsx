@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getCatalog } from "@/lib/catalog";
 import { asset, find, isPortrait, mediaUrl } from "@/lib/media";
+import { INSTAGRAM, WHATSAPP_LABEL, WHATSAPP_URL } from "@/lib/contact";
 import { Hero, type HeroSlide } from "@/components/Hero";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { PreviewVideo } from "@/components/MediaFrame";
@@ -142,7 +143,7 @@ export default async function Home() {
       <section className="bg-paper py-20 text-espresso sm:py-32">
         <div className="wrap grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:gap-24">
           <Reveal>
-            <p className="font-display text-[1.9rem] leading-[1.2] text-balance sm:text-5xl">
+            <p className="text-[1.6rem] leading-[1.3] font-normal tracking-[-0.01em] text-balance sm:text-[2.6rem] sm:leading-[1.2]">
               Casa criativa independente de produção audiovisual. Conectamos direção, criação e produção para desenvolver
               universos visuais, narrativas cinematográficas e experiências de marca.
             </p>
@@ -161,7 +162,7 @@ export default async function Home() {
             Ver o portfólio
           </Link>
           <Link href="/fotografia" className="pill border-espresso/30 text-espresso hover:border-espresso">
-            Fotografia da Bia
+            Fotografias
           </Link>
         </div>
       </section>
@@ -276,14 +277,14 @@ export default async function Home() {
             <li key={s} className="flex items-center">
               {i > 0 && <span className="mx-3 text-glow sm:mx-5">→</span>}
               <Reveal delay={i * 0.07}>
-                <span className="font-display text-2xl sm:text-4xl">{s}</span>
+                <span className="text-xl font-normal tracking-[-0.01em] sm:text-3xl">{s}</span>
               </Reveal>
             </li>
           ))}
         </ol>
         <ScrollLine
           text="One vision. Multiple creative possibilities."
-          className="display mt-12 max-w-[18ch] text-[2.6rem] leading-[1.04] sm:text-7xl"
+          className="mt-12 max-w-[20ch] text-[2.2rem] leading-[1.1] font-normal tracking-[-0.02em] text-balance sm:text-6xl"
         />
       </section>
 
@@ -306,6 +307,22 @@ export default async function Home() {
                 ponta a ponta ou em etapas específicas.
               </p>
               <p className="max-w-[40ch] text-mute">Conte o que você precisa. Alinhamos conceito e escopo e voltamos com uma proposta.</p>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <ul className="mt-10 max-w-[420px] border-t border-line">
+                <li className="border-b border-line">
+                  <a href={WHATSAPP_URL} target="_blank" rel="noopener" className="group flex items-baseline justify-between gap-4 py-4">
+                    <span className="label">WhatsApp</span>
+                    <span className="transition-colors group-hover:text-glow">{WHATSAPP_LABEL}</span>
+                  </a>
+                </li>
+                <li className="border-b border-line">
+                  <a href={INSTAGRAM.url} target="_blank" rel="noopener" className="group flex items-baseline justify-between gap-4 py-4">
+                    <span className="label">Instagram</span>
+                    <span className="transition-colors group-hover:text-glow">{INSTAGRAM.handle}</span>
+                  </a>
+                </li>
+              </ul>
             </Reveal>
           </div>
           <Reveal>

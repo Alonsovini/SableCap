@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { NAV } from "@/lib/nav";
+import { asset } from "@/lib/media";
 
 
 const EASE = [0.2, 0.7, 0.2, 1] as const;
@@ -38,8 +39,9 @@ export function Header() {
         style={{ paddingTop: "env(safe-area-inset-top, 0px)" }}
       >
         <div className="wrap flex h-16 items-center justify-between gap-4">
-          <Link href="/" className="font-display text-[1.6rem] leading-none tracking-[0.06em]" aria-label="SABLE CAB, início">
-            SC
+          <Link href="/" className="block shrink-0" aria-label="SABLE CAB, início">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset("/assets/logo-sc.png")} alt="" width={465} height={380} className="h-10 w-auto sm:h-12" />
           </Link>
           <nav aria-label="Atalhos" className="hidden items-center gap-7 lg:flex">
             {NAV.slice(0, 2).concat(NAV.slice(6, 7)).map((n) => (

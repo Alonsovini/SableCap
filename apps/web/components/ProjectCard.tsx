@@ -86,8 +86,8 @@ export function ProjectCard({ p, index, total }: { p: CatalogProject; index: num
             playsInline
             preload="none"
             poster={poster ? mediaUrl(poster.storageKey) : undefined}
-            className={`absolute inset-0 h-full w-full object-cover transition-[opacity,filter] duration-700 ${
-              on ? "opacity-100 grayscale-0" : "opacity-0 grayscale"
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
+              on ? "opacity-100" : "opacity-0"
             }`}
           />
         )}
@@ -97,8 +97,8 @@ export function ProjectCard({ p, index, total }: { p: CatalogProject; index: num
             src={mediaUrl(firstPhoto.storageKey)}
             alt=""
             loading="lazy"
-            className={`absolute inset-0 h-full w-full object-cover transition-[opacity,filter] duration-700 ${
-              on ? "opacity-100 grayscale-0" : "opacity-0 grayscale"
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
+              on ? "opacity-100" : "opacity-0"
             }`}
           />
         )}

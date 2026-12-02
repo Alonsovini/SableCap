@@ -50,7 +50,7 @@ export function Gallery({ photos, title }: { photos: CatalogMedia[]; title: stri
                 loading="lazy"
                 width={ph.width ?? undefined}
                 height={ph.height ?? undefined}
-                className="h-full w-full object-cover grayscale-[.25] transition duration-700 ease-out-soft group-hover:scale-[1.03] group-hover:grayscale-0"
+                className="h-full w-full object-cover transition-transform duration-700 ease-out-soft group-hover:scale-[1.04]"
               />
             </button>
           </li>
