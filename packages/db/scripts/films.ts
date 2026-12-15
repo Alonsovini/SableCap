@@ -19,6 +19,7 @@ export const FILMS: FilmDef[] = [
   { project: "bliss", source: "Lançamento Bliss.mp4", title: "Lançamento Bliss", credit: "Alonso" },
   { project: "montt", source: "MonttCo Lançamento.mov", title: "Lançamento MonttCo", credit: "Alonso" },
   { project: "oxxo", source: "Oxxo - Red Bull.mp4", title: "Oxxo e Red Bull", credit: "Alonso" },
+  { project: "six", source: "Six Luxury.mp4", title: "Six Luxury Summit", credit: "Alonso" },
   { project: "otelo", source: "Trabalhos Carlos/Academia Brasileira de Cinema ( Otelo) .mov", title: "Academia Brasileira de Cinema", credit: "Carlos" },
   { project: "otelo", source: "Trabalhos Carlos/Anúncio- Prêmio Otelo.mov", title: "Anúncio Prêmio Grande Otelo", credit: "Carlos" },
   { project: "casacor", source: "Trabalhos Carlos/Anúncio CasaCor 2026.mov", title: "Anúncio CasaCor 2026", credit: "Carlos" },

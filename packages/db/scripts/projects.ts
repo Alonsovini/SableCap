@@ -35,7 +35,7 @@ export const PROJECTS: ProjectDef[] = [
   { slug: "otelo", market: "events", name: "Prêmio Grande Otelo", kind: "live", preview: "otelo", cover: "logo-otelo", vimeo: "1250019103" },
   { slug: "eucatex", market: "events", name: "Eucatex (Expo Revestir)", kind: "live", preview: "eucatex", cover: "logo-exporevestir" },
   { slug: "cortag", market: "events", name: "Cortag", kind: "live", preview: "cortag", cover: "logo-cortag" },
-  { slug: "six", market: "hospitality", name: "Six Luxury Summit", kind: "photo", cover: "logo-six", coverPad: "14%", photos: "six" },
+  { slug: "six", market: "hospitality", name: "Six Luxury Summit", kind: "mix", preview: "six", cover: "logo-six", coverPad: "14%", photos: "six" },
   { slug: "casacor", market: "hospitality", name: "CasaCor 2026", kind: "live", preview: "casacor", cover: "logo-casacor", vimeo: "1250019104" },
   { slug: "casamento", market: "hospitality", name: "Casamento em restaurante", kind: "film", preview: "casamento", cover: "casamento-cover", coverPad: "0", vimeo: "1249813939" },
   { slug: "quintoandar", market: "hospitality", name: "QuintoAndar", kind: "live", preview: "quintoandar", cover: "logo-quintoandar" },

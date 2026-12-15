@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:35:07.797Z",
+  "generatedAt": "2026-12-15T17:14:29.313Z",
   "markets": [
     {
       "slug": "sports",
@@ -50,10 +50,6 @@
           "width": 900,
           "height": 472,
           "aspect": "225:118",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -64,10 +60,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 1
         },
         {
@@ -78,10 +70,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -92,10 +80,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -106,10 +90,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -120,10 +100,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -134,10 +110,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -148,10 +120,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -162,10 +130,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -176,10 +140,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -190,10 +150,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
         }
       ]
@@ -221,10 +177,6 @@
           "width": 900,
           "height": 210,
           "aspect": "30:7",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -235,10 +187,6 @@
           "width": 1717,
           "height": 1800,
           "aspect": "1717:1800",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 1
         },
         {
@@ -249,10 +197,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -263,10 +207,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -277,10 +217,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -291,10 +227,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -305,10 +237,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -319,10 +247,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -333,10 +257,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -347,10 +267,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -361,10 +277,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
         }
       ]
@@ -392,24 +304,16 @@
           "width": 900,
           "height": 118,
           "aspect": "450:59",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "corehaus.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -420,24 +324,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249813960",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 65,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -448,24 +334,6 @@
           "width": 1201,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 1
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "films/corehaus-1.mp4",
-          "thumbKey": "films/corehaus-1.jpg",
-          "width": 1080,
-          "height": 1920,
-          "aspect": "9:16",
-          "duration": 64.923,
-          "title": "Core Haus Sexta",
-          "credit": "Alonso",
-          "sizeBytes": 41119605,
           "order": 1
         },
         {
@@ -476,10 +344,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -490,10 +354,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -504,10 +364,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -518,10 +374,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -532,10 +384,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -546,10 +394,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -560,10 +404,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -574,10 +414,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -588,11 +424,31 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "films/corehaus-1.mp4",
+          "thumbKey": "films/corehaus-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "aspect": "9:16",
+          "duration": 64.922993,
+          "title": "Core Haus Sexta",
+          "credit": "Alonso",
+          "sizeBytes": 41119605,
+          "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813960",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 65,
+          "order": 0
         }
       ]
     },
@@ -619,24 +475,16 @@
           "width": 1103,
           "height": 318,
           "aspect": "1103:318",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "goldko.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -647,24 +495,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249814386",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 58,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -675,24 +505,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 1
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "films/goldko-1.mp4",
-          "thumbKey": "films/goldko-1.jpg",
-          "width": 1080,
-          "height": 1920,
-          "aspect": "9:16",
-          "duration": 58.36667,
-          "title": "GoldKo Anália Franco",
-          "credit": "Alonso",
-          "sizeBytes": 44644208,
           "order": 1
         },
         {
@@ -703,10 +515,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -717,10 +525,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -731,10 +535,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -745,10 +545,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -759,10 +555,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -773,10 +565,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -787,10 +575,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -801,10 +585,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -815,11 +595,31 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "films/goldko-1.mp4",
+          "thumbKey": "films/goldko-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "aspect": "9:16",
+          "duration": 58.366667,
+          "title": "GoldKo Anália Franco",
+          "credit": "Alonso",
+          "sizeBytes": 44644208,
+          "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249814386",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 58,
+          "order": 0
         }
       ]
     },
@@ -846,24 +646,16 @@
           "width": 900,
           "height": 415,
           "aspect": "180:83",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "oxxo.mp4",
-          "thumbKey": null,
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -874,24 +666,6 @@
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249813936",
-          "thumbKey": null,
-          "width": 426,
-          "height": 240,
-          "aspect": "16:9",
-          "duration": 23,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -902,11 +676,21 @@
           "width": 1920,
           "height": 1080,
           "aspect": "16:9",
-          "duration": 23.433332,
+          "duration": 23.433333,
           "title": "Oxxo e Red Bull",
           "credit": "Alonso",
           "sizeBytes": 11317237,
           "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813936",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 23,
+          "order": 0
         }
       ]
     },
@@ -933,24 +717,16 @@
           "width": 920,
           "height": 581,
           "aspect": "920:581",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "mandy.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -961,24 +737,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249813937",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 55,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -994,6 +752,16 @@
           "credit": "Alonso",
           "sizeBytes": 32912906,
           "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813937",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 55,
+          "order": 0
         }
       ]
     },
@@ -1020,24 +788,16 @@
           "width": 657,
           "height": 399,
           "aspect": "219:133",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "otelo.mp4",
-          "thumbKey": null,
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1048,24 +808,6 @@
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1250019103",
-          "thumbKey": null,
-          "width": 426,
-          "height": 240,
-          "aspect": "16:9",
-          "duration": 55,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1090,11 +832,21 @@
           "width": 1920,
           "height": 1080,
           "aspect": "16:9",
-          "duration": 55.333332,
+          "duration": 55.333333,
           "title": "Anúncio Prêmio Grande Otelo",
           "credit": "Carlos",
           "sizeBytes": 41627332,
           "order": 2
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1250019103",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 55,
+          "order": 0
         }
       ]
     },
@@ -1121,24 +873,16 @@
           "width": 626,
           "height": 228,
           "aspect": "313:114",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "eucatex.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1149,10 +893,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1194,24 +934,16 @@
           "width": 939,
           "height": 290,
           "aspect": "939:290",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "cortag.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1222,10 +954,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1236,7 +964,7 @@
           "width": 1080,
           "height": 1920,
           "aspect": "9:16",
-          "duration": 51.36667,
+          "duration": 51.366667,
           "title": "Cortag",
           "credit": "Carlos",
           "sizeBytes": 41683046,
@@ -1248,7 +976,7 @@
       "slug": "six",
       "market": "hospitality",
       "name": "Six Luxury Summit",
-      "kind": "photo",
+      "kind": "mix",
       "coverKey": "logo-six",
       "coverPad": "14%",
       "vimeoId": null,
@@ -1267,10 +995,26 @@
           "width": 993,
           "height": 1002,
           "aspect": "1:1",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
+          "order": 0
+        },
+        {
+          "type": "video",
+          "role": "preview",
+          "storageKey": "six.mp4",
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
+          "duration": 12,
+          "order": 0
+        },
+        {
+          "type": "image",
+          "role": "poster",
+          "storageKey": "six.jpg",
+          "thumbKey": null,
+          "width": 720,
+          "height": 1280,
+          "aspect": "9:16",
           "order": 0
         },
         {
@@ -1281,10 +1025,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 1
         },
         {
@@ -1295,10 +1035,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -1309,10 +1045,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -1323,10 +1055,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -1337,10 +1065,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -1351,10 +1075,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -1365,10 +1085,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -1379,10 +1095,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -1393,10 +1105,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -1407,11 +1115,21 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "films/six-1.mp4",
+          "thumbKey": "films/six-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "aspect": "9:16",
+          "duration": 47.024,
+          "title": "Six Luxury Summit",
+          "credit": "Alonso",
+          "sizeBytes": 27426621,
+          "order": 1
         }
       ]
     },
@@ -1438,24 +1156,16 @@
           "width": 900,
           "height": 342,
           "aspect": "50:19",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "casacor.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1466,24 +1176,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1250019104",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 44,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1494,7 +1186,7 @@
           "width": 1080,
           "height": 1920,
           "aspect": "9:16",
-          "duration": 43.733334,
+          "duration": 43.733333,
           "title": "Anúncio CasaCor 2026",
           "credit": "Carlos",
           "sizeBytes": 20173424,
@@ -1513,6 +1205,16 @@
           "credit": "Carlos",
           "sizeBytes": 16642706,
           "order": 2
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1250019104",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 44,
+          "order": 0
         }
       ]
     },
@@ -1539,24 +1241,16 @@
           "width": 1166,
           "height": 1750,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "casamento.mp4",
-          "thumbKey": null,
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1567,24 +1261,6 @@
           "width": 1280,
           "height": 720,
           "aspect": "16:9",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249813939",
-          "thumbKey": null,
-          "width": 426,
-          "height": 240,
-          "aspect": "16:9",
-          "duration": 94,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1600,6 +1276,16 @@
           "credit": "Alonso",
           "sizeBytes": 58997433,
           "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813939",
+          "width": 426,
+          "height": 240,
+          "aspect": "16:9",
+          "duration": 94,
+          "order": 0
         }
       ]
     },
@@ -1626,24 +1312,16 @@
           "width": 787,
           "height": 104,
           "aspect": "787:104",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "quintoandar.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1654,10 +1332,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1668,7 +1342,7 @@
           "width": 1080,
           "height": 1920,
           "aspect": "9:16",
-          "duration": 85.44444,
+          "duration": 85.444444,
           "title": "QuintoAndar Lilian",
           "credit": "Carlos",
           "sizeBytes": 75306788,
@@ -1699,24 +1373,16 @@
           "width": 900,
           "height": 119,
           "aspect": "900:119",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "montt.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1727,24 +1393,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249813940",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 52,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1760,6 +1408,16 @@
           "credit": "Alonso",
           "sizeBytes": 33126958,
           "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249813940",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 52,
+          "order": 0
         }
       ]
     },
@@ -1786,24 +1444,16 @@
           "width": 1400,
           "height": 485,
           "aspect": "280:97",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "bliss.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1814,24 +1464,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1249814311",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 72,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -1842,24 +1474,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 1
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "films/bliss-1.mp4",
-          "thumbKey": "films/bliss-1.jpg",
-          "width": 1080,
-          "height": 1920,
-          "aspect": "9:16",
-          "duration": 72.423,
-          "title": "Lançamento Bliss",
-          "credit": "Alonso",
-          "sizeBytes": 53280602,
           "order": 1
         },
         {
@@ -1870,10 +1484,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -1884,10 +1494,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -1898,10 +1504,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -1912,10 +1514,6 @@
           "width": 1800,
           "height": 1200,
           "aspect": "3:2",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -1926,10 +1524,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -1940,10 +1534,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -1954,10 +1544,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -1968,10 +1554,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -1982,11 +1564,31 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "films/bliss-1.mp4",
+          "thumbKey": "films/bliss-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "aspect": "9:16",
+          "duration": 72.422993,
+          "title": "Lançamento Bliss",
+          "credit": "Alonso",
+          "sizeBytes": 53280602,
+          "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1249814311",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 72,
+          "order": 0
         }
       ]
     },
@@ -2018,14 +1620,10 @@
           "type": "video",
           "role": "preview",
           "storageKey": "explore.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -2036,24 +1634,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 0
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "vimeo:1251726113",
-          "thumbKey": null,
-          "width": 240,
-          "height": 426,
-          "aspect": "9:16",
-          "duration": 61,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -2064,24 +1644,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
-          "order": 1
-        },
-        {
-          "type": "video",
-          "role": "film",
-          "storageKey": "films/explore-1.mp4",
-          "thumbKey": "films/explore-1.jpg",
-          "width": 1080,
-          "height": 1920,
-          "aspect": "9:16",
-          "duration": 60.533993,
-          "title": "Explore Mode GoldBergh",
-          "credit": "Alonso",
-          "sizeBytes": 50983068,
           "order": 1
         },
         {
@@ -2092,10 +1654,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 2
         },
         {
@@ -2106,10 +1664,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 3
         },
         {
@@ -2120,10 +1674,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 4
         },
         {
@@ -2134,10 +1684,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 5
         },
         {
@@ -2148,10 +1694,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 6
         },
         {
@@ -2162,10 +1704,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 7
         },
         {
@@ -2176,10 +1714,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 8
         },
         {
@@ -2190,10 +1724,6 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 9
         },
         {
@@ -2204,11 +1734,31 @@
           "width": 1200,
           "height": 1800,
           "aspect": "2:3",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 10
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "films/explore-1.mp4",
+          "thumbKey": "films/explore-1.jpg",
+          "width": 1080,
+          "height": 1920,
+          "aspect": "9:16",
+          "duration": 60.533991,
+          "title": "Explore Mode GoldBergh",
+          "credit": "Alonso",
+          "sizeBytes": 50983068,
+          "order": 1
+        },
+        {
+          "type": "video",
+          "role": "film",
+          "storageKey": "vimeo:1251726113",
+          "width": 240,
+          "height": 426,
+          "aspect": "9:16",
+          "duration": 61,
+          "order": 0
         }
       ]
     },
@@ -2235,24 +1785,16 @@
           "width": 650,
           "height": 1000,
           "aspect": "13:20",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
           "type": "video",
           "role": "preview",
           "storageKey": "f1.mp4",
-          "thumbKey": null,
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
           "duration": 12,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -2263,10 +1805,6 @@
           "width": 720,
           "height": 1280,
           "aspect": "9:16",
-          "duration": null,
-          "title": null,
-          "credit": null,
-          "sizeBytes": null,
           "order": 0
         },
         {
@@ -2277,7 +1815,7 @@
           "width": 1080,
           "height": 1920,
           "aspect": "9:16",
-          "duration": 39.433334,
+          "duration": 39.433333,
           "title": "Anúncio F1 2026",
           "credit": "Carlos",
           "sizeBytes": 9598345,

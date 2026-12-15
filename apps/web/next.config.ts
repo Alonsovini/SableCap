@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
-import { cpSync, existsSync, lstatSync, rmSync } from "node:fs";
-import { resolve } from "node:path";
+import { cpSync, existsSync, lstatSync, rmSync, statSync } from "node:fs";
+import { relative, resolve } from "node:path";
 
 // STATIC_EXPORT=1 gera um site estático em out/ (GitHub Pages). Sem ela, build normal (Vercel).
 const exportMode = !!process.env.STATIC_EXPORT;
@@ -17,10 +17,15 @@ if ((process.env.VERCEL || process.env.CI || exportMode) && !/^https?:/.test(pro
     );
   }
   if (existsSync(dest) && lstatSync(dest).isSymbolicLink()) rmSync(dest);
-  if (!existsSync(resolve(dest, "films"))) {
-    cpSync(src, dest, { recursive: true, filter: (f) => !f.endsWith(".part.mp4") });
-    console.log("media/ copiada para public/media");
-  }
+  // Copia só o que falta ou mudou de tamanho: uma cópia antiga não esconde vídeos novos
+  cpSync(src, dest, {
+    recursive: true,
+    filter: (f) => {
+      if (f.endsWith(".part.mp4")) return false;
+      const to = resolve(dest, relative(src, f));
+      return !existsSync(to) || statSync(f).isDirectory() || statSync(to).size !== statSync(f).size;
+    },
+  });
 }
 
 const config: NextConfig = {
